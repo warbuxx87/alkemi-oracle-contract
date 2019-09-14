@@ -1,0 +1,3 @@
+# Alkemi-Oracle
+
+The oracle is in charge of book keeping. During this process the oracle collects all completed trades and profit reports from the containers. After a time based period or a volume trigger is reached the oracle will send a vote action to the smart contract for a new settlement event to take place. This will include the current settlement ID and a Hash of the current book data.  After a majority of the oracles vote for a resettlement to occur with the same settlement id and hash the smart contract will initiate a settlement event. During the settlement event the Exchange Containers will be paused to ensure no new data is generated during the event.
