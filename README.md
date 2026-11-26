@@ -1,3 +1,19 @@
+# Alkemi Oracle Contract
+
+> Solidity oracle contract that records book-keeping votes from oracle nodes and triggers settlement events. Truffle.
+
+<p>
+<img src="https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white" alt="Solidity" />
+<img src="https://img.shields.io/badge/Truffle-5E464D?style=flat-square&logo=truffle&logoColor=white" alt="Truffle" />
+</p>
+
+**About this repo:** The on-chain side of the platform's oracle design (2019): [book-keeper nodes](https://github.com/warbuxx87/book-keeper-node) submit votes here, which trigger settlement. Written by me. The original notes follow.
+
+---
+
+<details open>
+<summary><b>Original README</b></summary>
+
 # Alkemi-Oracle
 [![Documentation](https://img.shields.io/badge/documentation-yes-brightgreen.svg)](https://alkemi.atlassian.net/wiki/spaces/EI/pages/2883820/Oracle)
 
@@ -25,3 +41,6 @@ With public key encryption, reporters cannot manipulate the price.
 * Watchers: external actors that review the data and alert the network of corrupted data sources. They form the last line of defense to prevent against economic attacks on the oracle network.
 * TODO Token:​ An ERC20 token that serves as a protection against economic attacks on the oracle network.
 * TODO ​Voters:​ Token holders who maintain the data quality by voting on corrupted data sources.
+
+
+</details>
